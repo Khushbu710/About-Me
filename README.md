@@ -160,13 +160,29 @@ Recently I've been focused on AI agents, smart contracts, Ethereum, and privacy-
 
 ## 📫 Let's Connect
 
-🌐 Portfolio: https://khushbu-sharma.vercel.app
+<p>
 
-💼 LinkedIn: https://www.linkedin.com/in/khushbu-sharma-152440351
+<a href="https://khushbu-sharma.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-F7EFEA?style=for-the-badge&logo=vercel&logoColor=5A3D3B"/>
+</a>
 
-📧 Email: khushbu.sharma7105@gmail.com
+<a href="https://github.com/Khushbu710" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-F7EFEA?style=for-the-badge&logo=github&logoColor=5A3D3B"/>
+</a>
 
-🐦 X: https://x.com/Khushbu_710
+<a href="https://www.linkedin.com/in/khushbu-sharma-152440351" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-F7EFEA?style=for-the-badge&logo=linkedin&logoColor=5A3D3B"/>
+</a>
+
+<a href="https://x.com/Khushbu_710" target="_blank">
+  <img src="https://img.shields.io/badge/X-F7EFEA?style=for-the-badge&logo=x&logoColor=5A3D3B"/>
+</a>
+
+<a href="mailto:khushbu.sharma7105@gmail.com">
+  <img src="https://img.shields.io/badge/Email-F7EFEA?style=for-the-badge&logo=gmail&logoColor=5A3D3B"/>
+</a>
+
+</p>
 
 ---
 
