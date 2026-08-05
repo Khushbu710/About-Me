@@ -110,29 +110,23 @@ Recently I've been focused on AI agents, smart contracts, Ethereum, and privacy-
 ---
 
 
-## 📈 GitHub Stats
+
+# 📈 GitHub Stats
 
 <p align="center">
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=Khushbu710&show_icons=true&theme=rose_pine&hide_border=true&include_all_commits=true&count_private=true"
-    alt="GitHub Stats"
-  />
 
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khushbu710&layout=compact&theme=rose_pine&hide_border=true&langs_count=8"
-    alt="Top Languages"
-  />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Khushbu710&show_icons=true&theme=rose_pine&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khushbu710&layout=compact&theme=rose_pine&hide_border=true"/>
+
 </p>
 
 ---
 
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=Khushbu710&theme=rose-pine&hide_border=true"
-    alt="GitHub Streak"
-  />
+
+<img src="https://streak-stats.demolab.com?user=Khushbu710&theme=rose-pine&hide_border=true"/>
+
 </p>
 
 <!-- ---
@@ -140,11 +134,10 @@ Recently I've been focused on AI agents, smart contracts, Ethereum, and privacy-
 ## 📊 Contribution Graph
 
 <p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Khushbu710&theme=github-light&hide_border=true"
-    alt="Contribution Graph"
-  />
-</p>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Khushbu710&theme=github-light&hide_border=true"/>
+
+</p> -->
 
 ---
 
