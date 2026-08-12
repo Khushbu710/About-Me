@@ -115,9 +115,9 @@ Recently I've been focused on AI agents, smart contracts, Ethereum, and privacy-
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Khushbu710&show_icons=true&theme=rose_pine&hide_border=true"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Khushbu710&show_icons=true&theme=rose_pine&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khushbu710&layout=compact&theme=rose_pine&hide_border=true"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Khushbu710&layout=compact&theme=rose_pine&hide_border=true"/>
 
 </p>
 
@@ -125,7 +125,7 @@ Recently I've been focused on AI agents, smart contracts, Ethereum, and privacy-
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=Khushbu710&theme=rose-pine&hide_border=true"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Khushbu710&theme=rose-pine&hide_border=true"/>
 
 </p>
 
