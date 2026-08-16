@@ -135,7 +135,7 @@ Recently I've been focused on AI agents, smart contracts, Ethereum, and privacy-
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Khushbu710&theme=github-light&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=Khushbu710&theme=rose-pine&hide_border=true"/>
 
 </p> -->
 
